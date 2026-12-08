@@ -1,0 +1,30 @@
+:root{--ink:#0b1f2a;--panel:#112a38;--gold:#facc15;--green:#34d378;--red:#ff6b6b;--text:#e8f0f4;--muted:#a9bcc6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--text);font:17px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--gold)}a:hover{color:#fde68a}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid #1d3a4b}
+header .wrap{display:flex;align-items:center;gap:14px;padding:14px 20px;flex-wrap:wrap}
+header img{width:52px;height:52px;border-radius:50%}
+header .name{font-weight:800;font-size:22px;color:#fff;text-decoration:none}
+header .name span{color:var(--gold)}
+nav{margin-left:auto;display:flex;gap:18px;flex-wrap:wrap}
+nav a{color:var(--text);text-decoration:none;font-weight:600}nav a:hover{color:var(--gold)}
+.hero{padding:56px 0 24px}
+.hero h1{font-size:clamp(34px,6vw,54px);line-height:1.1;margin:0 0 14px;color:#fff}
+.hero h1 span{color:var(--gold)}
+.hero p{font-size:20px;color:var(--muted);margin:0 0 24px}
+.btn{display:inline-block;background:var(--gold);color:var(--ink);font-weight:800;padding:12px 22px;border-radius:999px;text-decoration:none}
+.btn:hover{background:#fde68a;color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin:28px 0}
+.card{background:var(--panel);border-radius:14px;padding:20px}
+.card h3{margin:0 0 6px;color:#fff}
+.tag{display:inline-block;font-size:13px;font-weight:800;padding:3px 10px;border-radius:999px;margin-bottom:10px}
+.t-g{background:var(--green);color:var(--ink)}.t-y{background:var(--gold);color:var(--ink)}.t-r{background:var(--red);color:#fff}
+.note{background:var(--panel);border-left:4px solid var(--gold);padding:14px 18px;border-radius:8px;color:var(--muted)}
+main.doc{padding:40px 0}
+main.doc h1{color:#fff;margin-top:0}
+main.doc h2{color:#fff;margin-top:32px;font-size:22px}
+main.doc li{margin:4px 0}
+footer{border-top:1px solid #1d3a4b;margin-top:48px;padding:22px 0;color:var(--muted);font-size:15px}
+footer a{margin-right:16px}
